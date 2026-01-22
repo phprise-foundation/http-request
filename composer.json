@@ -1,0 +1,35 @@
+{
+    "name": "phprise/http-request",
+    "description": "Atomic repository for Requests of HTTP Connector based on the OTAKU Manifesto.",
+    "type": "project",
+    "require": {
+        "php": "^8.4",
+        "phprise/http-contract": "^1.0",
+        "phprise/http-value-object": "^1.0",
+        "phprise/common-value-object": "^1.0",
+        "phprise/data-transfer-object": "^1.1",
+        "psr/http-message": "^2.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.5",
+        "vimeo/psalm": "^6.14"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Phprise\\Http\\Request\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Esdras Schonevald",
+            "email": "esdras.schonevald@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "scripts": {
+        "post-create-project-cmd": [
+            "php bin/setup.php"
+        ]
+    }
+}
