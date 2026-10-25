@@ -1,7 +1,7 @@
 {
     "name": "phprise/http-request",
     "description": "Atomic repository for Requests of HTTP Connector based on the OTAKU Manifesto.",
-    "type": "project",
+    "type": "library",
     "require": {
         "php": "^8.4",
         "phprise/http-contract": "^1.0",
